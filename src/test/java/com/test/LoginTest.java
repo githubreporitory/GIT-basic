@@ -17,6 +17,6 @@ public class LoginTest {
 
         System.out.println("Title: " + driver.getTitle());
 
-        driver.quit();
+        driver.close();
     }
 }
