@@ -15,8 +15,8 @@ public class LoginTest {
 
         driver.get("https://opensource-demo.orangehrmlive.com/");
 
-        System.out.println("Title: " + driver.getTitle());
+        System.out.println("Title page: " + driver.getTitle());
 
-        driver.close();
+        driver.quit();
     }
 }
